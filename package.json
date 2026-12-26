@@ -1,0 +1,16 @@
+{
+  "name": "saghfe-no",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saghfe No Architecture Studio Website — استودیو معماری و طراحی داخلی سقف نو",
+  "scripts": {
+    "build": "tailwindcss -i assets/css/input.css -o assets/css/style.css --minify",
+    "dev": "tailwindcss -i assets/css/input.css -o assets/css/style.css --watch",
+    "preview": "python3 -m http.server 4173 --bind 0.0.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/forms": "^0.5.9",
+    "tailwindcss": "^3.4.17"
+  }
+}
